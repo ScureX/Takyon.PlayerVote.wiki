@@ -10,6 +10,7 @@ This mod enables players to vote on different things like skipping a map or kick
 # Check these following links to get help:
 
 ## Contributing
+[Contributing](Contributing.md)
 
 ## Commands
 
